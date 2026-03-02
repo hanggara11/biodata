@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profil Mahasiswa</title>
+
+<style>
+
+/* ===== RESET ===== */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+background:#111;
+padding:15px 0;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-weight:bold;
+padding:8px 15px;
+border-radius:8px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#00c6ff;
+}
+
+.active{
+background:#0077ff;
+}
+
+/* ===== BODY ===== */
+body{
+background:linear-gradient(135deg,#0077ff,#00c6ff);
+color:white;
+text-align:center;
+}
+
+/* ===== HERO SECTION ===== */
+.hero{
+padding:60px 20px;
+}
+
+/* FOTO */
+.hero img{
+width:200px;
+height:200px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+margin-bottom:20px;
+}
+
+/* ===== CARD ===== */
+.container{
+max-width:900px;
+margin:40px auto;
+background:rgba(0,0,0,0.4);
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+/* INFO */
+.info{
+font-size:18px;
+margin:10px 0;
+}
+
+/* MAP */
+iframe{
+margin-top:20px;
+border-radius:15px;
+width:100%;
+max-width:700px;
+}
+
+/* FOOTER */
+footer{
+margin-top:30px;
+font-size:14px;
+opacity:0.8;
+}
+
+/* ANIMASI */
+.container{
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+<a href="hanggara-1.html" class="active">Home</a>
+<a href="beranda.html">Biodata</a>
+<a href="kontak.html">Kontak</a>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+
+<h1>Profil Mahasiswa</h1>
+
+<img src="foto.diri.jpg" alt="Foto Mahasiswa">
+
+<h2>I Made Hanggara Kesuma Dewa</h2>
+
+</section>
+
+<!-- ===== CONTENT ===== -->
+<div class="container">
+
+<div class="info">
+<b>NIM :</b> 2413231010
+</div>
+
+<div class="info">
+<b>Kampus :</b><br>
+Universitas I Gusti Bagus Sugriwa Denpasar
+</div>
+
+<h2>📍 Lokasi Rumah</h2>
+
+<iframe src="https://www.google.com/maps/embed?pb=!4v1771582989490!6m8!1m7!1scjAklie7iCsYa_byV8ah9A!2m2!1d-8.552029258874734!2d115.2454421556495!3f300.6306880154866!4f-17.346090578670456!5f0.7820865974627469"
+height="450"
+style="border:0;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+<footer>
+© 2026 | GitHub Pages Mahasiswa
+</footer>
+
+</div>
+
+</body>
+</html>
